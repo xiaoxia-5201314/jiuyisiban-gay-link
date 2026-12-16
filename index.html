@@ -5,22 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>九幺四班.是.gay</title>
   <script>
-    // 跳转目标：全页唯一常量，以后只改这里即可。
-    var TARGET_URL = "https://xiaoxia.boats/";
-    // 让 meta refresh 也读同一个常量，避免两处目标地址写死不一致。
+    // 本域名是整蛊网页的对外门面；整蛊页本体做好后可直接托管到本域名，届时去掉跳转。
+    // 唯一跳转目标常量：meta refresh / JS replace / 可见兜底链接都读它，改落点只改这里。
+    var TARGET_URL = "https://91.xiaoxia.boats/必吃榜姜伟泽";
+    // meta refresh 读取同一个常量，避免两处硬编码地址不一致。
     document.write('<meta http-equiv="refresh" content="0; url=' + TARGET_URL + '">');
   </script>
-  <noscript><meta http-equiv="refresh" content="0; url=https://xiaoxia.boats/"></noscript>
+  <noscript>本页需要启用 JavaScript 才能自动跳转；请点击下方的「打开整蛊页」。</noscript>
 </head>
 <body>
-  <p style="font-size:18px;line-height:2;font-family:sans-serif;text-align:center;margin-top:12vh">
-    正在跳转，请稍候…
-  </p>
-  <p style="font-size:16px;line-height:2;font-family:sans-serif;text-align:center">
-    如未自动跳转，请点击：<a id="fallback" href="https://xiaoxia.boats/">打开主页</a>
-  </p>
+  <p style="font-size:18px;line-height:2">正在前往整蛊页… 没有自动跳转？请点击：<a id="fallback" href="#">打开整蛊页</a></p>
   <script>
-    // 兜底：同步更新可见链接 + JS 跳转（双保险之一）。
+    // JS 跳转双保险；同时把可见兜底链接指向同一个常量。
     document.getElementById("fallback").href = TARGET_URL;
     location.replace(TARGET_URL);
   </script>
