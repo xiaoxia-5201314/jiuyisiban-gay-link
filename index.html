@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>九幺四班.是.gay</title>
+  <script>
+    // 跳转目标：全页唯一常量，以后只改这里即可。
+    var TARGET_URL = "https://xiaoxia.boats/";
+    // 让 meta refresh 也读同一个常量，避免两处目标地址写死不一致。
+    document.write('<meta http-equiv="refresh" content="0; url=' + TARGET_URL + '">');
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://xiaoxia.boats/"></noscript>
+</head>
+<body>
+  <p style="font-size:18px;line-height:2;font-family:sans-serif;text-align:center;margin-top:12vh">
+    正在跳转，请稍候…
+  </p>
+  <p style="font-size:16px;line-height:2;font-family:sans-serif;text-align:center">
+    如未自动跳转，请点击：<a id="fallback" href="https://xiaoxia.boats/">打开主页</a>
+  </p>
+  <script>
+    // 兜底：同步更新可见链接 + JS 跳转（双保险之一）。
+    document.getElementById("fallback").href = TARGET_URL;
+    location.replace(TARGET_URL);
+  </script>
+</body>
+</html>
